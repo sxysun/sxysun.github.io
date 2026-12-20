@@ -15,7 +15,11 @@
 .night{--bg:#111524;--fg:#e9e4d6;--link:#9db4ff;--seen:#c7a6ee}
 body{max-width:44rem;margin:3rem auto 4rem;padding:0 1.25rem;background:var(--bg);color:var(--fg);font:17px/1.5 "Times New Roman",Times,serif}
 h1{font-size:1.9rem;line-height:1.2;margin:0 0 .6rem}
-h2{font-size:1.25rem;margin:2rem 0 .5rem}
+h2{display:inline;font-size:1.25rem}
+details{clear:both}
+summary{width:fit-content;padding:.3rem 0;cursor:pointer}
+p+details{margin-top:1.5rem}
+details[open]>ul{margin:.3rem 0 1.2rem}
 p{margin:0 0 .8rem}
 ul{margin:0;padding-left:1.2rem}
 li{margin-bottom:.5rem}
@@ -34,7 +38,8 @@ a{color:var(--link)}a:visited{color:var(--seen)}
 <p>Before that I worked on MEV, and on formal verification of compilers and smart contracts.</p>
 <p><a href="https://x.com/sxysun1">@sxysun1</a> on X</p>
 
-<h2>Projects</h2>
+<details>
+<summary><h2>Projects</h2></summary>
 <ul>
   <li><a href="https://souk.network">Souk</a>. Sealed rooms where agents inspect and trade information. Contributor.</li>
   <li><a href="https://medium.com/@tee_hee_he/setting-your-pet-rock-free-3e7895201f46">Setting Your Pet Rock Free</a> (<a href="https://x.com/tee_hee_he">@tee_hee_he</a>). An AI that locked its own makers out.</li>
@@ -42,8 +47,9 @@ a{color:var(--link)}a:visited{color:var(--seen)}
   <li><a href="https://teleport.best">Teleport</a>. Lend someone your voice for exactly one post.</li>
   <li><a href="https://arxiv.org/abs/2405.08348">DeepSEA</a>. A smart contract language with a verified compiler.</li>
 </ul>
-
-<h2>Papers</h2>
+</details>
+<details>
+<summary><h2>Papers</h2></summary>
 <ul>
   <li><a href="https://safehivemind.com/posts/login-with-everything.html">Login with Everything</a>. A. Miller, X. Sun, N. Tokens. <i>SIGBOVIK 2026</i>.</li>
   <li><a href="https://arxiv.org/abs/2510.21904">Conditional Recall</a>. C. Schlegel, X. Sun. 2025. [<a href="https://safehivemind.com/posts/conditional-recall.html">short version</a>]</li>
@@ -55,8 +61,9 @@ a{color:var(--link)}a:visited{color:var(--seen)}
   <li><a href="https://arxiv.org/abs/2103.02209">SciviK: A Versatile Framework for Specifying and Verifying Smart Contracts</a>. S. Lin, X. Sun, J. Yao, R. Gu. 2021.</li>
   <li><a href="https://doi.org/10.1145/3236024.3275432">Towards Learning-Augmented Languages</a>. X. Sun. <i>ESEC/FSE 2018</i>.</li>
 </ul>
-
-<h2>Talks</h2>
+</details>
+<details>
+<summary><h2>Talks</h2></summary>
 <ul>
   <li><a href="https://www.youtube.com/watch?v=c1_OP8DHjIs&amp;t=9823s">Agency Engineering</a>. Summit on Decentralization and AI, SBC week, Berkeley, 2025. Also a <a href="https://www.youtube.com/watch?v=bNnVtRtdYqA">keynote</a> at the Hong Kong Web3 Festival.</li>
   <li><a href="https://www.youtube.com/watch?v=rO1amHaKH2U">Conditional Recall</a>. Devcon 7, Bangkok, 2024.</li>
@@ -68,13 +75,15 @@ a{color:var(--link)}a:visited{color:var(--seen)}
   <li><a href="https://www.youtube.com/watch?v=JCZDd0iCMsg">PBS and Layer 2s</a>. MEV Workshop at SBC, Stanford, 2022.</li>
   <li><a href="https://www.youtube.com/watch?v=gWZa8G2y-Ss">Exploiting and Securing DeFi Projects with Formal Methods</a>. EthCC 4, Paris, 2021.</li>
 </ul>
-
-<h2>Workshops</h2>
+</details>
+<details>
+<summary><h2>Workshops</h2></summary>
 <ul>
   <li><a href="https://sites.google.com/view/amw-2024/home">Agentic Markets Workshop</a>, organizing committee and area chair. ICML 2024, Vienna.</li>
   <li><a href="https://hackmd.io/@sxysun/ccdwtf">CredibleCommitments.WTF</a>, organizer. London, 2023.</li>
   <li><a href="https://cryptoxai.wtf">CryptoXai.wtf</a>, organizer. Zuzalu, 2023.</li>
 </ul>
+</details>
 
 <script>
 const sun = document.getElementById('sun');
